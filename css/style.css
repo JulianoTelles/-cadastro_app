@@ -1,0 +1,23 @@
+/* Garante que o corpo da página ocupe toda a altura da viewport */
+html, body {
+    height: 100%;
+}
+
+/* Opcional: Estilo de cards e formulários para um visual mais limpo */
+.card {
+    border-radius: 0.75rem;
+    border: none;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary {
+    /* Cor primária para os botões - segue o padrão Bootstrap */ 
+    
+}
+
+/* Estilo para focar o conteúdo no centro da tela */
+.form-container {
+    max-width: 700px; /* Limita a largura do formulário para melhor legibilidade */
+    margin-left: auto;
+    margin-right: auto;
+}
